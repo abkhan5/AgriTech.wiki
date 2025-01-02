@@ -1,2 +1,2 @@
 Welcome to the AgriTech wiki!
- Here we aim to be a one stop code base which shows everything in Azure and open source stack that can be connected. This is a highly opinonated code base so all feedback is welcom. Please reach out to me on [LinkedIn](https://www.linkedin.com/in/arshadbadarkhan/) 
+ Here we aim to be a one stop code base which shows everything in Azure and open source stack that can be connected. This is a highly opinonated code base so all feedback is welcome. Please reach out to me on [LinkedIn](https://www.linkedin.com/in/arshadbadarkhan/) 
